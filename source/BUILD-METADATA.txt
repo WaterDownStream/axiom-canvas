@@ -1,0 +1,12 @@
+Axiom Canvas 3.1.0
+Package: io.axiom.canvas
+Version code: 5
+Minimum Android API: 26 (Android 8.0)
+Target API: 34
+Compile API: 35
+Permissions declared: none
+Signature schemes: v2 and v3
+Signing certificate SHA-256: bce9e72b64404412c8c734366d65fb21e0a9d8065c78ef01fb7989f669b0154a
+Build: direct official Android build-tools pipeline, Java 17 strict warnings-as-errors
+Tests: strict Java warnings-as-errors, parser, variables/conditionals, computed columns, regression, CSV, measurement calibration/precision, resources, DEX, archive integrity, alignment, package metadata, signature
+Built: 2026-08-28 UTC
